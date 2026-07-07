@@ -1,0 +1,6 @@
+fastapi[standard]
+alembic
+pwdlib[argon2]
+pyjwt
+sqlmodel
+pytest
